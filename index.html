@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Հրավեր</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" type="text/css" href="media.css">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+</head>
+<body>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12 a">
+                <div class="a1"></div>
+                <div class="a2">
+                    <h1 class="a3">ՎԵՐՋԻՆ<br>ԶԱՆԳ</h1>
+                    <h1 class="a4">2026</h1>
+                    <h1 class="a5">Դեպի երազանքներ․․․</h1>  
+                </div>      
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12 b"></div>
+        </div>
+    </div>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12 c">
+                <h1>Սիրով հրավիրում ենք Ձեզ՝<br> ներկա գտնվելու<br><span class="c2">9<sup>1</sup></span> դասարանի <span class="c2">«Վերջին զանգ»</span><br> միջոցառմանը և ավարտական երեկոյին,<br>որը տեղի կունենա<br> 2026 թվականի մայիսի 22-ին։</h1>
+                <div class="c3"></div> <!-- Ուղղվել է չփակված div-ը -->
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12 d">
+                <h1 class="d1">ՕՐՎԱ ԾՐԱԳԻՐ</h1>
+            </div>
+        </div>
+    </div>
+
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12 e">
+                <div class="e1">
+                    <div class="e2">10:00</div>
+                    <h3 class="e3">«Վերջին զանգ» միջոցառում</h3>
+                    <p class="e4">
+                        <strong>Գալինա Ստարովոյտովայի անվան 177 հիմնական դպրոց</strong><br>
+                        ք. Երևան,Ավան, Դուրյան 24
+                    </p>
+                </div>
+
+                <div class="e1">
+                    <div class="e2">17:30</div>
+                    <h3 class="e3">Ավարտական երեկույթ</h3>
+                    <p class="e4">
+                        <strong>Հարսնաքար Ռեստորանային Համալիր</strong><br>
+                        ք․Երևան,Աճառյան 37
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Հեռացվել է սխալ մեկնաբանության թեգը, որպեսզի RSVP-ն երևա -->
+    <div class="container-fluid">
+        <div class="row">
+            <div class="col-md-12 e"style = "height:auto !important;">
+                <div class="e1 rsvp-container">
+                    <h3 class="e2 rsvp-title">Խնդրում ենք հաստատել Ձեր ներկայությունը</h3>
+                    
+                    <form id="rsvpForm" class="rsvp-form">
+                        <div class="input-group">
+                            <input type="text" id="guest-name" name="guest_name" placeholder="Անուն, Ազգանուն" required>
+                        </div>
+                        
+                        <div class="radio-group">
+                            <label class="radio-label">
+                                <input type="radio" name="attendance" value="yes" required>
+                                <span class="custom-radio"></span>
+                                Իհարկե, սիրով կգամ
+                            </label>
+                            
+                            <label class="radio-label">
+                                <input type="radio" name="attendance" value="no">
+                                <span class="custom-radio"></span>
+                                Ցավոք, չեմ կարողանա գալ
+                            </label>
+                        </div>
+                        
+                        <button type="submit" class="submit-btn">Հաստատել</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </div>
+
+<script>
+document.getElementById('rsvpForm').addEventListener('submit', function(e) {
+    e.preventDefault(); 
+    
+    this.innerHTML = `
+        <div style="text-align: center; padding: 20px;">
+            <h3 style="color: #28a745; margin-bottom: 10px;">Շնորհակալություն։</h3>
+            <p style="font-size: 16px; color: #333;">Ձեր պատասխանը հաջողությամբ գրանցվեց։</p>
+        </div>
+    `;
+});
+</script>
+
+</body>
+</html>

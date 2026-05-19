@@ -1,0 +1,272 @@
+.a {
+    height: auto;
+    min-height: 400px;
+    background: url(jki.jpeg) no-repeat center/cover;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px;
+}
+
+.a1 {
+    width: 350px;
+    height: 350px;
+    border-radius: 50%;
+    background: url(Wh.jpeg) no-repeat center/cover;
+}
+
+.a2 {
+    width: 100%;
+    max-width: 900px;
+    text-align: center;
+}
+
+.a3 {
+    font-size: clamp(60px, 10vw, 180px); 
+    font-family: "Lucida Sans Unicode", "Lucida Grande";
+    color: rgb(205,155,0);
+}
+
+.a4 {
+    color: rgb(0,44,108);
+    font-weight: bold;
+    font-size: clamp(30px, 5vw, 70px);
+}
+
+.a5 {
+    color: rgb(0,44,108);
+    font-size: clamp(20px, 3vw, 50px);
+}
+
+.b {
+    width: 100%;
+    height: 900px;
+    background: url(DSC_756.jpg) no-repeat center/cover fixed;
+}
+
+/* ՈՒՂՂՎԱԾ Է ԱՅՍՏԵՂ. height: 900px-ը փոխարինվել է min-height: 900px-ով */
+.c {
+    height: auto;
+    min-height: 900px;
+    background: url(jki.jpeg) no-repeat center/cover;
+    text-align: center;
+    padding: 40px 20px; /* Ավելացվել է padding, որպեսզի տեքստը կպած չլինի եզրերին */
+}
+
+.c1 {
+    font-family: "Lucida Sans Unicode", "Lucida Grande";
+    font-size: 50px;
+}
+
+/* ՈՒՂՂՎԱԾ Է. Փակվել է սույն բլոկի ձևավոր փակագիծը */
+.c3 {
+    width: 100%;
+    max-width: 800px;
+    height: 450px;
+    background: url(mgn.png) no-repeat center/cover;
+    margin: 0 auto;
+}
+
+@media (max-width: 768px) {
+    .a {
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .a1 {
+        width: 280px; 
+        height: 280px;
+    }
+
+    .b {
+        height: 500px;
+        background-attachment: scroll;
+    }
+
+    .c {
+        height: auto;
+        min-height: auto; /* Չեղարկում ենք մեծ բարձրությունը փոքր էկրանների համար */
+        padding: 40px 20px;
+    }
+
+    .c1 {
+        font-size: 28px;
+    }
+
+    .c3 {
+        width: 100%;
+        max-width: 500px;
+        height: 280px; 
+    }
+}
+
+@media (max-width: 480px) {
+    .a1 {
+        width: 220px;
+        height: 220px;
+    }
+
+    .b {
+        height: 350px;
+    }
+
+    .c3 {
+        height: 180px;
+    }
+}
+
+.d {
+    height: auto;
+    min-height: 80px; 
+    
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    flex-wrap: wrap; 
+    gap: 15px; 
+    font-family: "Lucida Sans Unicode", "Lucida Grande", sans-serif;
+    letter-spacing: 2px;
+    padding: 15px;
+}
+
+.e {
+    height: auto; 
+    display: flex;
+    flex-direction: column;
+    max-width: 600px; 
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.e1 {
+    background: #ffffff;
+    border-radius: 12px;
+    padding: 20px 15px; 
+    margin-bottom: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    border-left: 4px solid #cd9b00;
+    text-align: left; 
+}
+
+.e2 {
+    font-size: clamp(22px, 5vw, 28px);
+    font-weight: bold;
+    color: #002c6c;
+    margin: 0 0 6px 0;
+}
+
+.e3 {
+    font-size: clamp(18px, 4vw, 22px);
+    font-weight: 600;
+    color: #222222;
+    margin: 0 0 10px 0;
+}
+
+.e4 {
+    font-size: clamp(14px, 3.5vw, 16px);
+    color: #666666;
+    margin: 5px 0;
+    line-height: 1.5;
+}
+
+.rsvp-container {
+    text-align: center !important; 
+    padding: 30px 20px !important;
+}
+
+.rsvp-title {
+    margin-bottom: 25px;
+    font-family: "Georgia", serif;
+    line-height: 1.4;
+}
+
+.rsvp-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    font-size: 16px;
+    border: 1px solid #cccccc;
+    border-radius: 8px;
+    outline: none;
+    transition: border-color 0.3s ease;
+    font-family: inherit;
+}
+
+.input-group input:focus {
+    border-color: #002c6c; 
+    box-shadow: 0 0 5px rgba(0, 44, 108, 0.1);
+}
+
+.radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    text-align: left; 
+    padding: 5px;
+}
+
+.radio-label {
+    display: flex;
+    align-items: center;
+    font-size: clamp(15px, 4vw, 17px);
+    color: #333333;
+    cursor: pointer;
+    position: relative;
+    user-select: none;
+}
+
+.radio-label input {
+    position: absolute;
+    opacity: 0;
+    cursor: pointer;
+}
+
+.custom-radio {
+    width: 20px;
+    height: 20px;
+    border: 2px solid #002c6c;
+    border-radius: 50%;
+    margin-right: 12px;
+    display: inline-block;
+    position: relative;
+}
+
+.radio-label input:checked ~ .custom-radio::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 10px;
+    height: 10px;
+    background-color: #cd9b00;
+    border-radius: 50%;
+}
+
+.submit-btn {
+    background-color: #002c6c;
+    color: #ffffff;
+    border: none;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    border-radius: 8px;
+    cursor: pointer;
+    letter-spacing: 1px;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+    margin-top: 10px;
+}
+
+.submit-btn:hover {
+    background-color: #001f4d;
+}
+
+.submit-btn:active {
+    transform: scale(0.98);
+}
